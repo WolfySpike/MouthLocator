@@ -1,0 +1,42 @@
+# Python 和本地开发工具
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+
+# 运行环境、模型和检测记录
+/runtime/
+/models/
+/results/
+*.task
+*.log
+*.csv
+
+# 避免把个人照片、录屏和课设材料带入仓库
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.mp4
+*.avi
+*.mov
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+*.zip
+*.7z
+*.rar
+!/samples/crew.jpg
+!/samples/aldrin.jpg
+!/samples/astronaut.png
+!/docs/preview.png

@@ -1,0 +1,19 @@
+样图来源
+
+三张照片均由 NASA 提供，用于机器视觉课程实验。NASA 允许教育和信息展示用途，使用时请保留来源署名，避免暗示 NASA 对作品的认可。
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+astronaut.png
+NASA，Eileen Collins 肖像。取自 scikit-image 0.24.0，其文档注明该图已进入公有领域。
+https://raw.githubusercontent.com/scikit-image/scikit-image/v0.24.0/skimage/data/astronaut.png
+https://scikit-image.org/docs/0.24.x/api/skimage.data.html#skimage.data.astronaut
+
+crew.jpg
+NASA / Johnson Space Center，阿波罗 11 号三人合照，编号 S69-31739。Wikimedia Commons 标注为美国公有领域作品。
+https://images-assets.nasa.gov/image/S69-31739/S69-31739~medium.jpg
+https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg
+
+aldrin.jpg
+NASA / Johnson Space Center，Edwin E. Aldrin Jr. 肖像，编号 S69-31743。Wikimedia Commons 标注为美国公有领域作品。
+https://images-assets.nasa.gov/image/S69-31743/S69-31743~medium.jpg
+https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg
